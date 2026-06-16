@@ -3,14 +3,14 @@ import {
   useContext,
   useEffect,
   useState,
-  ReactNode
+  type ReactNode
 } from "react";
 
 import { useQuery } from "@tanstack/react-query";
 
 import { getTodos } from "../api/todosApi";
 
-import { Task } from "../types/Task";
+import type { Task } from "../types/Task";
 
 interface TasksContextType {
   tasks: Task[];
